@@ -93,7 +93,7 @@ $env:NODE_ENV="production"
 npm run build
 ```
 
-By default Dash generates links like `https://dashblocks.org/editor.html#123`. However, by setting the variables `ROOT=/` and `ROUTING_STYLE=wildcard` (in the same way that you set `NODE_ENV=production`), you can get routes like `https://dashblocks.org/123/editor` instead. Note that this requires a server that will setup the proper aliases. The webpack development server in scratch-gui is setup for this. For production you'd want something more like https://github.com/TurboWarp/turbowarp.org.
+By default Dash generates links like `https://professionalarduino-max.github.io/editor.html#123`. However, by setting the variables `ROOT=/` and `ROUTING_STYLE=wildcard` (in the same way that you set `NODE_ENV=production`), you can get routes like `https://professionalarduino-max.github.io/123/editor` instead. Note that this requires a server that will setup the proper aliases. The webpack development server in scratch-gui is setup for this. For production you'd want something more like https://github.com/TurboWarp/turbowarp.org.
 Note that Dash's community likely won't work for your mod, that's because we sat up CORS, have a server to get information from our community.
 
 ## Linking other packages {#linking}

@@ -12,7 +12,7 @@ Unsandboxed extensions run as plain `<script>` tags in the main window rather th
 
 To protect users from malicious extensions, extensions loaded from URLs will only run unsandboxed if their URL begins with one of these *exactly*:
 
- - `https://dashblocks.org/extensions/`
+ - `https://professionalarduino-max.github.io/extensions/`
  - `https://extensions.turbowarp.org/`
  - `https://extensions.penguinmod.com/`
  - `http://localhost:8000/`
@@ -177,7 +177,7 @@ If you're using the `vm`, `runtime` or `Cast` APIs a lot, common practise is to 
 
 ## Permissioned APIs
 
-Whereas sandboxed extensions are free to use APIs such as fetch() as they please, unsandboxed extensions should instead ask for permission before making a request to any remote service. This gives the user control over their privacy. While there are no technical measures enforcing this at runtime, it is required for all extensions on [dashblocks.org/extensions](https://dashblocks.org/extensions).
+Whereas sandboxed extensions are free to use APIs such as fetch() as they please, unsandboxed extensions should instead ask for permission before making a request to any remote service. This gives the user control over their privacy. While there are no technical measures enforcing this at runtime, it is required for all extensions on [dashblocks.org/extensions](https://professionalarduino-max.github.io/extensions).
 
 Requests to some popular services such as [GitHub Pages](https://pages.github.com/) or [GitLab Pages](https://about.gitlab.com/stages-devops-lifecycle/pages/) may be automatically approved, while requests to other random websites may show a prompt to the user. You shouldn't make any assumptions about this, and your code needs to ensure that it can gracefully handle the user rejecting the prompt (the extension should behave the same as it does when there is no internet connection).
 

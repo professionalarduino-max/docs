@@ -3,10 +3,10 @@ slug: /packager/
 hide_table_of_contents: true
 ---
 
-# Dash Packager
+# JumpBlocks Packager
 
 :::info
-Use the Dash Packager here: https://dashblocks.org/packager/
+Use the Dash Packager here: https://professionalarduino-max.github.io/packager/
 :::
 
 The Dash Packager converts Scratch projects into HTML files, zip archives, or executable programs for Windows, macOS, and Linux. It's like HTMLifier and the forkphorus packager.
